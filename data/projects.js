@@ -7,43 +7,13 @@
 */
 window.PORTFOLIO_PROJECTS = [
   {
-    id: 2,
-    title: "Brosur",
-    category: "others",
-    categoryLabel: "Desain Lainnya",
-    year: "2021",
-    thumbnail: "assets/images/portofolio/Desain Lainya/Brosur.jpg",
-    description:
-      "Desain brosur informasi salah satu tugas pada saat PKL SMK di Azkadigital printing.",
-    objective: "Menyajikan informasi lengkap dalam lipatan yang rapi.",
-    concept: "Pembagian panel dengan hierarki informasi yang jelas.",
-    process:
-      "Menyusun konten, menentukan layout lipatan, dan finalisasi cetak.",
-    software: ["CorelDRAW"],
-    gallery: ["assets/images/portofolio/Desain Lainya/Brosur.jpg"],
-  },
-  {
-    id: 3,
-    title: "Undangan",
-    category: "others",
-    categoryLabel: "Desain Lainnya",
-    year: "2021",
-    thumbnail: "assets/images/portofolio/Desain Lainya/Undangan 1.jpg",
-    description: "Pesanan Desain undangan untuk kebutuhan acara Pernikahan.",
-    objective: "Menyampaikan informasi acara dengan tampilan yang rapi.",
-    concept: "Tipografi dan ornamen sederhana yang selaras dengan tema acara.",
-    process: "Menentukan tema, menyusun informasi acara, dan finalisasi.",
-    software: ["CorelDRAW"],
-    gallery: ["assets/images/portofolio/Desain Lainya/Undangan 1.jpg"],
-  },
-  {
-    id: 4,
+    id: 1,
     title: "Poster Nobar Film",
     category: "poster",
     categoryLabel: "Poster Design",
     year: "2023",
     thumbnail: "assets/images/portofolio/Poster/poster nobar film.jpg",
-    description: "Poster ajakan acara nonton bareng film untu organisasi.",
+    description: "Poster ajakan acara nonton bareng film untuk organisasi.",
     objective: "Menarik perhatian audiens dan menginformasikan detail acara.",
     concept: "Visual bertema film dengan informasi acara yang mudah ditemukan.",
     process:
@@ -52,14 +22,14 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Poster/poster nobar film.jpg"],
   },
   {
-    id: 5,
+    id: 2,
     title: "Pamflet Prospek",
     category: "poster",
     categoryLabel: "Poster Design",
     year: "2024",
     thumbnail: "assets/images/portofolio/Poster/pafmlet prosspek.jpg.jpg",
     description:
-      "Memberikan Informasi terkait Kegiatan Proses Oriientasi Pengenalan Pondok.",
+      "Memberikan Informasi terkait Kegiatan Proses Orientasi Pengenalan Pondok.",
     objective: "Menyampaikan informasi secara jelas dan mudah dibaca.",
     concept: "Hierarki teks yang rapi dengan gaya visual yang konsisten.",
     process: "Menyusun konten, menentukan hierarki, dan menyempurnakan layout.",
@@ -71,7 +41,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
-    id: 6,
+    id: 3,
     title: "Vendel HKQ",
     category: "others",
     categoryLabel: "Desain Lainnya",
@@ -85,7 +55,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Desain Lainya/Vendel HKQ 1.jpg.jpg"],
   },
   {
-    id: 7,
+    id: 4,
     title: "ID Card Prospek",
     category: "others",
     categoryLabel: "Desain Lainnya",
@@ -100,7 +70,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Desain Lainya/id card prospek.jpg.jpg"],
   },
   {
-    id: 8,
+    id: 5,
     title: "Infografis Toko Outdoor",
     category: "others",
     categoryLabel: "Desain Lainnya",
@@ -109,7 +79,7 @@ window.PORTFOLIO_PROJECTS = [
       "assets/images/portofolio/Desain Lainya/infografis toko outdor.jpg.jpg",
     description: "Infografis untuk toko perlengkapan outdoor.",
     objective:
-      "Menyajikan informasi terkait projek kuliah membuat Protoype toko outdor secara visual agar mudah dipahami.",
+      "Menyajikan informasi terkait projek kuliah membuat Prototype toko outdoor secara visual agar mudah dipahami.",
     concept: "Ikon dan blok informasi dengan alur baca yang jelas.",
     process:
       "Mengumpulkan konten, menyusun alur informasi, dan merancang visual.",
@@ -119,7 +89,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
-    id: 9,
+    id: 6,
     title: "Piagam Penghargaan",
     category: "others",
     categoryLabel: "Desain Lainnya",
@@ -133,7 +103,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Desain Lainya/piagam penghargaan.png"],
   },
   {
-    id: 10,
+    id: 7,
     title: "Altura Outdoor Gear — E-Commerce",
     category: "uiux",
     categoryLabel: "UI/UX Design",
@@ -168,7 +138,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
-    id: 11,
+    id: 8,
     title: "Simpusku",
     category: "uiux",
     categoryLabel: "UI/UX Design",
@@ -216,21 +186,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
-    id: 12,
-    title: "Undangan",
-    category: "others",
-    categoryLabel: "Desain Lainnya",
-    year: "2026",
-    thumbnail: "assets/images/portofolio/Desain Lainya/undangan mbh 1.jpg.jpg",
-    description: "Pesanan Desain undangan untuk kebutuhan acara Pernikahan.",
-    objective: "Menyampaikan informasi acara dengan tampilan yang rapi.",
-    concept: "Tipografi dan ornamen sederhana yang selaras dengan tema acara.",
-    process: "Menentukan tema, menyusun informasi acara, dan finalisasi.",
-    software: ["CorelDRAW"],
-    gallery: ["assets/images/portofolio/Desain Lainya/undangan mbh 1.jpg.jpg"],
-  },
-  {
-    id: 13,
+    id: 9,
     title: "Es Cincau",
     category: "logo",
     categoryLabel: "Logo & Branding",
@@ -240,7 +196,7 @@ window.PORTFOLIO_PROJECTS = [
       "Desain logo dan identitas visual untuk brand minuman es cincau.",
     objective: "Menampilkan kesan segar dan mudah dikenali.",
     concept:
-      "Logo terinspirassi dari elemen kemasan yang di kembangan sebagai karakter yang tersenyu, dibuat dalam beberapa versi warna agar fleksibel dipakai pada media berbeda.",
+      "Logo terinspirasi dari elemen kemasan yang di kembangkan sebagai karakter yang tersenyum, dibuat dalam beberapa versi warna agar fleksibel dipakai pada media berbeda.",
     process: "Eksplorasi bentuk, pemilihan warna, dan penyusunan variasi logo.",
     software: ["CorelDRAW"],
     gallery: [
@@ -251,7 +207,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
-    id: 14,
+    id: 10,
     title: "ZA Desain",
     category: "logo",
     categoryLabel: "Logo & Branding",
@@ -259,7 +215,7 @@ window.PORTFOLIO_PROJECTS = [
     thumbnail:
       "assets/images/portofolio/Logo/ZA Desain/logo design za.jpg.jpeg",
     description:
-      "Logo dan branding pribadi ZA Desain ini adalah logo saya sensiri.",
+      "Logo dan branding pribadi ZA Desain ini adalah logo saya sendiri.",
     objective: "Membangun identitas personal yang sederhana dan profesional.",
     concept:
       "Penggunaan inisial dengan bentuk yang bersih dan mudah diterapkan.",
@@ -272,7 +228,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
-    id: 15,
+    id: 11,
     title: "Poster KPM A3",
     category: "poster",
     categoryLabel: "Poster Design",
@@ -289,7 +245,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Poster/poster kpm a3.jpg.jpg"],
   },
   {
-    id: 16,
+    id: 12,
     title: "Poster Senam",
     category: "poster",
     categoryLabel: "Poster Design",
@@ -305,7 +261,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Poster/poster senam.jpg.jpg"],
   },
   {
-    id: 17,
+    id: 13,
     title: "Banner Es 2026",
     category: "banner",
     categoryLabel: "Banner Design",
@@ -320,7 +276,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Banner/bener es 2026.jpg.png"],
   },
   {
-    id: 18,
+    id: 14,
     title: "X-Banner Es",
     category: "banner",
     categoryLabel: "Banner Design",
@@ -336,7 +292,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Banner/x banner es.jpg.png"],
   },
   {
-    id: 19,
+    id: 15,
     title: "X-Banner KPM",
     category: "banner",
     categoryLabel: "Banner Design",
@@ -351,7 +307,7 @@ window.PORTFOLIO_PROJECTS = [
     gallery: ["assets/images/portofolio/Banner/x banner kpm.jpg"],
   },
   {
-    id: 20,
+    id: 16,
     title: "Konten KPM",
     category: "social-media",
     categoryLabel: "Social Media Design",
@@ -367,6 +323,88 @@ window.PORTFOLIO_PROJECTS = [
       "assets/images/portofolio/Sosial Media Post/kpm 1.jpg",
       "assets/images/portofolio/Sosial Media Post/kpm 2.jpg",
       "assets/images/portofolio/Sosial Media Post/kpm  3.jpg",
+    ],
+  },
+  {
+    id: 17,
+    title: "Konten Kopi Senja",
+    category: "social-media",
+    categoryLabel: "Social Media Design",
+    year: "2026",
+    thumbnail:
+      "assets/images/portofolio/Sosial Media Post/kenalan dengan kopi senja post.jpg",
+    description: "Rangkaian konten feed Instagram untuk brand Kopi Senja.",
+    objective: "Menyusun konten yang konsisten dan menarik di feed.",
+    concept: "Grid, tipografi, dan warna brand yang seragam.",
+    process: "Menentukan tujuan konten, sistem layout, dan variasi desain.",
+    software: ["Affinity"],
+    gallery: [
+      "assets/images/portofolio/Sosial Media Post/kenalan dengan kopi senja post.jpg",
+      "assets/images/portofolio/Sosial Media Post/kopi gula aren post.jpg",
+      "assets/images/portofolio/Sosial Media Post/kopi susu senja cmyk post.jpg",
+    ],
+  },
+  {
+    id: 18,
+    title: "Kopi Senja",
+    category: "logo",
+    categoryLabel: "Logo & Branding",
+    year: "2026",
+    thumbnail: "assets/images/portofolio/Logo/kopi senja/INTRO.jpg",
+    description:
+      "Eksplorasi identitas visual untuk brand kedai kopi dengan suasana hangat dan akrab.",
+    objective:
+      "Membangun identitas yang mudah dikenali dan mampu merepresentasikan karakter brand.",
+    concept:
+      "Menggabungkan elemen kopi, suasana senja, dan bentuk sederhana agar identitas mudah diterapkan pada berbagai media.",
+    process:
+      "Dimulai dari memahami karakter brand, mengumpulkan referensi, membuat sketsa, mengembangkan logo, lalu menguji penerapannya pada media pendukung.",
+    software: ["Affinity"],
+    gallery: [
+      "assets/images/portofolio/Logo/kopi senja/INTRO.jpg",
+      "assets/images/portofolio/Logo/kopi senja/FILOSOFI LOGO.jpg",
+      "assets/images/portofolio/Logo/kopi senja/mockup.jpg",
+    ],
+  },
+  {
+    id: 19,
+    title: "Poster Porsche",
+    category: "poster",
+    categoryLabel: "Poster Design",
+    year: "2026",
+    thumbnail: "assets/images/portofolio/Poster/POSTER PORSCHE HITAM.jpg.jpg",
+    description:
+      "Desain poster bertema otomotif dengan nuansa Simple dan tegas.",
+    objective: "Menonjolkan produk sebagai fokus utama dengan kesan premium.",
+    concept: "Komposisi kontras tinggi dan tipografi tegas.",
+    process:
+      "Penyusunan komposisi, pengolahan warna, dan mockup poster pada dinding.",
+    software: ["Affinity"],
+    gallery: [
+      "assets/images/portofolio/Poster/POSTER PORSCHE HITAM.jpg.jpg",
+      "assets/images/portofolio/Poster/poster porsche dinding.jpg",
+    ],
+  },
+  {
+    id: 20,
+    title: "Kriukara",
+    category: "logo",
+    categoryLabel: "Logo & Branding",
+    year: "2026",
+    thumbnail: "assets/images/portofolio/Logo/kriukara/cover.jpg",
+    description:
+      "Perancangan identitas visual brand Kriukara beserta filosofi logo dan contoh penerapannya, ini merupakan project eksplorasi saya sendiri untuk mengasah skil desain saya.",
+    objective:
+      "Menciptakan logo yang mudah diingat dan konsisten di berbagai media.",
+    concept:
+      "Bentuk logo dikembangkan dari karakter brand, lalu dijelaskan melalui filosofi dan mockup.",
+    process:
+      "Riset brand, eksplorasi sketsa, pengembangan logo, dan pembuatan mockup penerapan.",
+    software: ["Affinity"],
+    gallery: [
+      "assets/images/portofolio/Logo/kriukara/cover.jpg",
+      "assets/images/portofolio/Logo/kriukara/filosofi.jpg",
+      "assets/images/portofolio/Logo/kriukara/contoh mockup.jpg",
     ],
   },
   {
@@ -407,88 +445,6 @@ window.PORTFOLIO_PROJECTS = [
       "assets/images/portofolio/Kemasan/BALADO.jpg",
       "assets/images/portofolio/Kemasan/BBQ.jpg",
       "assets/images/portofolio/Kemasan/KEJU.jpg",
-    ],
-  },
-  {
-    id: 23,
-    title: "Konten Kopi Senja",
-    category: "social-media",
-    categoryLabel: "Social Media Design",
-    year: "2026",
-    thumbnail:
-      "assets/images/portofolio/Sosial Media Post/kenalan dengan kopi senja post.jpg",
-    description: "Rangkaian konten feed Instagram untuk brand Kopi Senja.",
-    objective: "Menyusun konten yang konsisten dan menarik di feed.",
-    concept: "Grid, tipografi, dan warna brand yang seragam.",
-    process: "Menentukan tujuan konten, sistem layout, dan variasi desain.",
-    software: ["Affinity"],
-    gallery: [
-      "assets/images/portofolio/Sosial Media Post/kenalan dengan kopi senja post.jpg",
-      "assets/images/portofolio/Sosial Media Post/kopi gula aren post.jpg",
-      "assets/images/portofolio/Sosial Media Post/kopi susu senja cmyk post.jpg",
-    ],
-  },
-  {
-    id: 24,
-    title: "Kopi Senja",
-    category: "logo",
-    categoryLabel: "Logo & Branding",
-    year: "2026",
-    thumbnail: "assets/images/portofolio/Logo/kopi senja/INTRO.jpg",
-    description:
-      "Eksplorasi identitas visual untuk brand kedai kopi dengan suasana hangat dan akrab.",
-    objective:
-      "Membangun identitas yang mudah dikenali dan mampu merepresentasikan karakter brand.",
-    concept:
-      "Menggabungkan elemen kopi, suasana senja, dan bentuk sederhana agar identitas mudah diterapkan pada berbagai media.",
-    process:
-      "Dimulai dari memahami karakter brand, mengumpulkan referensi, membuat sketsa, mengembangkan logo, lalu menguji penerapannya pada media pendukung.",
-    software: ["Affinity"],
-    gallery: [
-      "assets/images/portofolio/Logo/kopi senja/INTRO.jpg",
-      "assets/images/portofolio/Logo/kopi senja/FILOSOFI LOGO.jpg",
-      "assets/images/portofolio/Logo/kopi senja/mockup.jpg",
-    ],
-  },
-  {
-    id: 25,
-    title: "Poster Porsche",
-    category: "poster",
-    categoryLabel: "Poster Design",
-    year: "2026",
-    thumbnail: "assets/images/portofolio/Poster/POSTER PORSCHE HITAM.jpg.jpg",
-    description:
-      "Desain poster bertema otomotif dengan nuansa Simple dan tegas.",
-    objective: "Menonjolkan produk sebagai fokus utama dengan kesan premium.",
-    concept: "Komposisi kontras tinggi dan tipografi tegas.",
-    process:
-      "Penyusunan komposisi, pengolahan warna, dan mockup poster pada dinding.",
-    software: ["Affinity"],
-    gallery: [
-      "assets/images/portofolio/Poster/POSTER PORSCHE HITAM.jpg.jpg",
-      "assets/images/portofolio/Poster/poster porsche dinding.jpg",
-    ],
-  },
-  {
-    id: 26,
-    title: "Kriukara",
-    category: "logo",
-    categoryLabel: "Logo & Branding",
-    year: "2026",
-    thumbnail: "assets/images/portofolio/Logo/kriukara/cover.jpg",
-    description:
-      "Perancangan identitas visual brand Kriukara beserta filosofi logo dan contoh penerapannya, ini merupakan project eksplorasi saya sendiri untuk mengahah skil deesain saya.",
-    objective:
-      "Menciptakan logo yang mudah diingat dan konsisten di berbagai media.",
-    concept:
-      "Bentuk logo dikembangkan dari karakter brand, lalu dijelaskan melalui filosofi dan mockup.",
-    process:
-      "Riset brand, eksplorasi sketsa, pengembangan logo, dan pembuatan mockup penerapan.",
-    software: ["Affinity"],
-    gallery: [
-      "assets/images/portofolio/Logo/kriukara/cover.jpg",
-      "assets/images/portofolio/Logo/kriukara/filosofi.jpg",
-      "assets/images/portofolio/Logo/kriukara/contoh mockup.jpg",
     ],
   },
 ];
