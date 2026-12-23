@@ -15,6 +15,34 @@ document.addEventListener("DOMContentLoaded", () => {
   updateScrollUI();
   window.addEventListener("scroll", updateScrollUI, { passive: true });
 
+  // ===== Mode gelap / terang (BARU) =====
+  const themeToggle = document.querySelector(".theme-toggle");
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  const applyTheme = (theme) => {
+    document.documentElement.setAttribute("data-theme", theme);
+    themeMeta?.setAttribute(
+      "content",
+      theme === "dark" ? "#1d1e22" : "#ecedf2",
+    );
+    try {
+      localStorage.setItem("theme", theme);
+    } catch (e) {}
+  };
+  themeMeta?.setAttribute(
+    "content",
+    document.documentElement.getAttribute("data-theme") === "dark"
+      ? "#1d1e22"
+      : "#ecedf2",
+  );
+  themeToggle?.addEventListener("click", () => {
+    const now =
+      document.documentElement.getAttribute("data-theme") === "dark"
+        ? "light"
+        : "dark";
+    applyTheme(now);
+  });
+  // ===== akhir mode gelap / terang =====
+
   menuToggle?.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
     menuToggle.setAttribute("aria-expanded", String(!isOpen));
